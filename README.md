@@ -1,6 +1,6 @@
 # Nooks
 
-One inbox for your business channels, ranked by priority, with timed reminders.
+Unified business inbox that ranks email, chat, and meeting messages by priority and sends timed reminders. In active development.
 
 ## Status
 Phase 1: foundation (in progress)
